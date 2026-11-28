@@ -49,3 +49,9 @@ firebase-gizli/
 ### Personal notes (not part of the public repo) ###
 CLAUDE.md
 DEMO-KOPYA-KAGIDI.md
+
+### Yerel dosyalar (demo verisi, test betikleri, ajan konuşmaları; repoya girmez) ###
+local/
+
+# Yerel ajan notlari (GitHub'a girmez)
+docs/STATUS.md
