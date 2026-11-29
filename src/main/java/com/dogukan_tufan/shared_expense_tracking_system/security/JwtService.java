@@ -12,7 +12,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.Date;
 
-// Creates and reads the JWTs used to authenticate requests (HS256, see CLAUDE.md section 8).
+// Creates and reads the JWTs used to authenticate requests (HS256).
 // The signing key is built straight from app.jwt.secret's raw UTF-8 bytes -- that string already
 // needs to be 32+ characters (= 32+ bytes = 256+ bits), which is exactly what HS256 requires.
 @Component

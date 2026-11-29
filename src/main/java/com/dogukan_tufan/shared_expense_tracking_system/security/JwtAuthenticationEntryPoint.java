@@ -15,8 +15,7 @@ import java.time.Instant;
 // Without this, Spring Security's own default for "no/invalid JWT on a protected route" is a
 // bare 403 with no body. @RestControllerAdvice can't catch it either -- it only runs for
 // exceptions thrown inside a controller, and this happens earlier, in the security filter chain.
-// This makes missing/invalid auth return 401 in the same JSON shape as every other error
-// (CLAUDE.md section 9).
+// This makes missing/invalid auth return 401 in the same JSON shape as every other error.
 @Component
 @RequiredArgsConstructor
 public class JwtAuthenticationEntryPoint implements AuthenticationEntryPoint {

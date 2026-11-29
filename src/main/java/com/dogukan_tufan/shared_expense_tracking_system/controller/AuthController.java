@@ -16,7 +16,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
-// Thin by design (CLAUDE.md section 5): validate the request (@Valid), call the service, return
+// Thin by design: validate the request (@Valid), call the service, return
 // a DTO. No business logic lives here.
 // @SecurityRequirements (empty) overrides the global bearerAuth requirement from OpenApiConfig --
 // these endpoints are public, so Swagger UI should not show a lock icon on them.

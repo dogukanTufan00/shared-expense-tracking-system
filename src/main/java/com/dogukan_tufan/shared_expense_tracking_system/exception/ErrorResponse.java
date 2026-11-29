@@ -2,7 +2,7 @@ package com.dogukan_tufan.shared_expense_tracking_system.exception;
 
 import java.time.Instant;
 
-// The one JSON error shape every error response uses (CLAUDE.md section 9), e.g.:
+// The one JSON error shape every error response uses, e.g.:
 // { "timestamp": "...", "status": 400, "error": "Bad Request", "message": "...", "path": "/api/..." }
 public record ErrorResponse(
         Instant timestamp,

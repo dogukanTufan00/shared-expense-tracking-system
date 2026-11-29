@@ -30,7 +30,7 @@ import java.util.Set;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-// CLAUDE.md section 6: "Balances are computed from Expense/ExpenseShare/Payment, not stored."
+// Balances are computed from Expense/ExpenseShare/Payment, not stored.
 // Nothing here is persisted -- every call recomputes from scratch. This gives each member a
 // single net number rather than a full pairwise "who owes whom" ledger: simpler to build, test
 // and explain, at the cost of not telling you which specific person to pay. Good enough for this

@@ -48,7 +48,7 @@ public class GlobalExceptionHandler {
 
     // Also covers "you're not an active member of this household" -- we deliberately return the
     // same 404 as a truly nonexistent id, instead of 403, so a stranger can't tell a private
-    // household apart from one that was never created (CLAUDE.md section 7, open decision #3).
+    // household apart from one that was never created.
     @ExceptionHandler(ResourceNotFoundException.class)
     public ResponseEntity<ErrorResponse> handleNotFound(ResourceNotFoundException ex, HttpServletRequest request) {
         return buildResponse(HttpStatus.NOT_FOUND, ex.getMessage(), request);
@@ -91,7 +91,7 @@ public class GlobalExceptionHandler {
     // Thrown by AuthenticationManager.authenticate() in AuthService.login() when the email
     // doesn't exist OR the password is wrong -- same exception type either way, and we return
     // the same generic message either way, so a client can't use this to probe which emails
-    // are registered (CLAUDE.md section 8).
+    // are registered.
     @ExceptionHandler(AuthenticationException.class)
     public ResponseEntity<ErrorResponse> handleAuthentication(AuthenticationException ex, HttpServletRequest request) {
         return buildResponse(HttpStatus.UNAUTHORIZED, "Invalid email or password", request);

@@ -14,7 +14,7 @@ import org.springframework.security.authentication.UsernamePasswordAuthenticatio
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
-// Business rules live here, not in the controller (CLAUDE.md section 5): the controller only
+// Business rules live here, not in the controller: the controller only
 // validates the request shape and calls this.
 @Service
 @RequiredArgsConstructor
@@ -42,7 +42,7 @@ public class AuthService {
         // Delegates to AppUserDetailsService + the BCryptPasswordEncoder bean under the hood.
         // Throws an AuthenticationException (bad email or bad password, same exception either
         // way) if it doesn't match -- GlobalExceptionHandler turns that into a generic 401
-        // without saying which one was wrong (CLAUDE.md section 8).
+        // without saying which one was wrong.
         authenticationManager.authenticate(
                 new UsernamePasswordAuthenticationToken(request.email(), request.password()));
 

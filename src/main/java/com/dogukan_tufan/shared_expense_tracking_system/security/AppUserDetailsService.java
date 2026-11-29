@@ -11,7 +11,7 @@ import org.springframework.stereotype.Service;
 import java.util.Collections;
 
 // Spring Security calls this to load a user by "username" -- in this project that's the email
-// (see CLAUDE.md section 8: subject = user email). No roles/authorities yet: every endpoint we
+// (the JWT subject is the user email). No roles/authorities yet: every endpoint we
 // have so far only needs "is this a logged-in user", so we hand back an empty authority list.
 @Service
 @RequiredArgsConstructor

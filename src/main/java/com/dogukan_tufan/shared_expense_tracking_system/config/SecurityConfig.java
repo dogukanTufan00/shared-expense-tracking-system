@@ -15,7 +15,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
 
-// Wires together everything in CLAUDE.md section 8:
+// Wires together the security rules:
 // - stateless sessions (no cookies, every request must carry its own JWT)
 // - CSRF disabled (CSRF protects cookie-based sessions; a bearer-token API has nothing for it to protect)
 // - which routes are public vs. require a valid JWT
