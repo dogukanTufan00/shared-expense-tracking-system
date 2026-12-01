@@ -2,6 +2,8 @@
 
 # Ortak Gider Takip Sistemi
 
+[![CI](https://github.com/dogukanTufan00/shared-expense-tracking-system/actions/workflows/ci.yml/badge.svg)](https://github.com/dogukanTufan00/shared-expense-tracking-system/actions/workflows/ci.yml)
+
 Ev arkadaşlarıyla yaşayanlar için ortak ev giderlerini takip eden bir REST API. Türkiye'deki öğrenciler ve genç çalışanlar için yerelleştirilmiş bir Splitwise alternatifi.
 
 Kullanıcılar kayıt olur, bir ev (household) oluşturur, ev arkadaşlarını davet eder ve kimin neyi ödediğini (kira, faturalar, market, …) kaydeder. Her gider eşit, yüzdeye göre veya tam tutarlarla paylaştırılabilir. API, her üyenin güncel bakiyesini hesaplar ve herkesin borcunu kapatmak için gereken en az sayıda ödemeyi önerir.

@@ -2,6 +2,8 @@
 
 # Shared Expense Tracking System
 
+[![CI](https://github.com/dogukanTufan00/shared-expense-tracking-system/actions/workflows/ci.yml/badge.svg)](https://github.com/dogukanTufan00/shared-expense-tracking-system/actions/workflows/ci.yml)
+
 A REST API for tracking shared household expenses between roommates — a localized take on Splitwise for students and young professionals in Türkiye.
 
 Users register, create a household, invite their roommates, and record who paid for what (rent, utilities, groceries, …). Every expense can be split equally, by percentage, or by exact amounts. The API keeps a live balance for each member and suggests the fewest payments needed to settle everyone.
