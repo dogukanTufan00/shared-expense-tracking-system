@@ -31,10 +31,9 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 
 // Balances are computed from Expense/ExpenseShare/Payment, not stored.
-// Nothing here is persisted -- every call recomputes from scratch. This gives each member a
-// single net number rather than a full pairwise "who owes whom" ledger: simpler to build, test
-// and explain, at the cost of not telling you which specific person to pay. Good enough for this
-// checkpoint; pairwise debt simplification is a v2 idea if there's time left.
+// Nothing here is persisted -- every call recomputes from scratch. Two views are built:
+// each member's single net balance, and "who pays whom" as direct debts netted per pair of
+// people (see getSettlements below).
 @Service
 @RequiredArgsConstructor
 @Transactional(readOnly = true)

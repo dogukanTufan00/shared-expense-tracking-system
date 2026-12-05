@@ -6,7 +6,7 @@
 
 Ev arkadaşlarıyla yaşayanlar için ortak ev giderlerini takip eden bir REST API. Türkiye'deki öğrenciler ve genç çalışanlar için yerelleştirilmiş bir Splitwise alternatifi.
 
-Kullanıcılar kayıt olur, bir ev (household) oluşturur, ev arkadaşlarını davet eder ve kimin neyi ödediğini (kira, faturalar, market, …) kaydeder. Her gider eşit, yüzdeye göre veya tam tutarlarla paylaştırılabilir. API, her üyenin güncel bakiyesini hesaplar ve herkesin borcunu kapatmak için gereken en az sayıda ödemeyi önerir.
+Kullanıcılar kayıt olur, bir ev (household) oluşturur, ev arkadaşlarını davet eder ve kimin neyi ödediğini (kira, faturalar, market, …) kaydeder. Her gider eşit, yüzdeye göre veya tam tutarlarla paylaştırılabilir. API, her üyenin güncel bakiyesini hesaplar ve kimin kime ödeyeceğini önerir: borçlar her iki kişi arasında netleştirilir, böylece herkes gerçekten borçlu olduğu kişiye öder.
 
 API, mobil uygulamanın backend'idir: [roommate-expense-app](https://github.com/dogukanTufan00/roommate-expense-app) (Flutter, öncelikle Android).
 

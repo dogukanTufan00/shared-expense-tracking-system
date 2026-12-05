@@ -6,7 +6,7 @@
 
 A REST API for tracking shared household expenses between roommates — a localized take on Splitwise for students and young professionals in Türkiye.
 
-Users register, create a household, invite their roommates, and record who paid for what (rent, utilities, groceries, …). Every expense can be split equally, by percentage, or by exact amounts. The API keeps a live balance for each member and suggests the fewest payments needed to settle everyone.
+Users register, create a household, invite their roommates, and record who paid for what (rent, utilities, groceries, …). Every expense can be split equally, by percentage, or by exact amounts. The API keeps a live balance for each member and suggests who pays whom: debts are netted for each pair of people, so everyone pays the person they actually owe.
 
 The API is the backend for the mobile app: [roommate-expense-app](https://github.com/dogukanTufan00/roommate-expense-app) (Flutter, Android first).
 
